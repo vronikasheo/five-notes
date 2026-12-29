@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#181b20"><title>Пять нот — студия движения</title><style>
+:root{color-scheme:dark;--bg:#181b20;--card:#252930;--ink:#f7f3e8;--muted:#b7bac2;--gold:#e7bc6c;--mint:#9eddc7;--line:#3d424c;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 90% 0,#34352e 0,transparent 45%),var(--bg);color:var(--ink)}main{max-width:880px;margin:auto;padding:28px 24px 18px}button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}button:focus-visible{outline:3px solid var(--mint);outline-offset:3px}header,.brand,.heading,.under{display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{justify-content:flex-start}.mark{display:flex;gap:3px;align-items:center;padding:11px;background:#d9b167;border-radius:13px;width:51px;height:51px}.mark i{width:4px;background:#302a22;border-radius:3px;height:20px}.mark i:nth-child(2){height:29px}.mark i:nth-child(3){height:33px}.mark i:nth-child(4){height:26px}.mark i:nth-child(5){height:16px}h1{font-size:25px;line-height:1.05;margin:0;font-weight:650;letter-spacing:-.7px}header p{font-size:13px;color:var(--muted);margin:5px 0 0}.sound,.quiet{border:1px solid var(--line);border-radius:11px;background:transparent;min-height:44px;padding:8px 13px;color:var(--muted);font-size:14px}.sound{color:var(--gold);white-space:nowrap}.sound[aria-pressed=false]{color:var(--muted)}nav{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin:26px 0 16px;padding:5px;background:#202329;border:1px solid #363940;border-radius:13px}.tab{border:0;background:none;color:var(--muted);min-height:46px;font-weight:600;border-radius:9px;font-size:15px}.tab.active{background:#41423a;color:#f9ddaa}.panel{background:var(--card);border:1px solid #3a3f47;border-radius:23px;padding:26px;box-shadow:0 12px 35px #0002}.panel[hidden]{display:none}.eyebrow{font-size:11px;letter-spacing:1.7px;color:var(--gold);font-weight:700}h2{font-size:clamp(23px,5vw,36px);line-height:1.06;font-weight:570;letter-spacing:-1px;margin:8px 0 0}.counter{display:flex;flex-direction:column;align-items:center;min-width:72px;color:var(--muted);font-size:12px}.counter strong{font-size:30px;color:var(--gold);font-weight:500;line-height:1}.options{display:flex;gap:7px;flex-wrap:wrap;margin:23px 0 16px}.option{min-height:44px;border:1px solid var(--line);background:#292e35;color:var(--muted);border-radius:100px;padding:8px 15px;font-size:14px;font-weight:550}.option.active{border-color:var(--gold);background:#493f2c;color:#ffe4a9}.prompt{min-height:73px;display:flex;align-items:center;gap:12px;padding:12px 13px;background:#1e242a;border-radius:13px;margin:14px 0}.signal{width:12px;height:12px;border:2px solid var(--gold);background:var(--gold);border-radius:50%;box-shadow:0 0 13px #d9b16788;flex:none}.prompt>div:nth-child(2){flex:1}.prompt strong,.prompt span{display:block}.prompt strong{font-size:16px}.prompt span{font-size:13px;color:var(--muted);margin-top:4px}.prompt .quiet{font-size:13px;padding:6px 10px}.keyboard{display:flex;align-items:flex-start;justify-content:center;gap:5px;user-select:none;touch-action:none;border-radius:14px;background:#16191d;padding:8px;min-height:220px;box-shadow:inset 0 3px 12px #0008}.key{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:5px;flex:1;min-width:0;height:clamp(230px,39vw,330px);border:0;border-bottom:7px solid #bcb6a5;border-radius:7px 7px 13px 13px;background:linear-gradient(180deg,#f7f2e7,#e2dbcc);color:#403b33;padding:10px 0 16px;touch-action:none;transition:background .12s,transform .12s}.key:nth-child(1){height:clamp(187px,31vw,270px);margin-top:35px}.key:nth-child(5){height:clamp(212px,36vw,300px);margin-top:13px}.key.target{background:linear-gradient(180deg,#ffdf9a,#e2b15d);border-bottom-color:#b0843c;box-shadow:0 0 16px #f4c97555}.key.muted{background:linear-gradient(#66676a,#4c4e52);color:#e2e0d9;border-bottom-color:#373b40}.key.held{background:linear-gradient(#bfe9d6,#89c8af);transform:translateY(4px);border-bottom-color:#659780;color:#17392c}.key .num{font-size:clamp(25px,6vw,42px);font-weight:400}.key small{font-size:clamp(10px,1.9vw,13px);line-height:1.1;max-width:100%;overflow-wrap:normal}.under{padding-top:15px;color:var(--muted);font-size:13px}.lead{color:var(--muted);line-height:1.5;margin:17px 0 0}.canvas-wrap{border-radius:13px;background:#19262a;overflow:hidden;border:1px solid #3d4d4f}.canvas-wrap.paper{background:#e8dfc9;border-color:#c3b699}canvas{display:block;width:100%;height:clamp(230px,48vw,365px);touch-action:none;cursor:crosshair}aside{margin-top:18px;border:1px solid #383d43;background:#22262b;display:flex;gap:13px;padding:16px 18px;border-radius:14px;align-items:flex-start}aside .aside-icon{color:var(--mint);font-size:23px}aside strong{font-size:15px;color:var(--mint)}aside p{font-size:13px;color:var(--muted);margin:6px 0 0;line-height:1.5}footer{color:#93969e;text-align:center;font-size:12px;margin:20px 0 5px}@media(max-width:480px){main{padding:18px 12px 12px}.panel{padding:15px 11px;border-radius:17px}.heading{gap:4px}.keyboard{min-height:190px;padding:5px;gap:3px}.key{padding-bottom:10px}.key small{font-size:10px;letter-spacing:-.25px}.options{gap:5px;margin:17px 0 12px}.option{padding:8px 12px}.prompt{gap:8px;padding:9px}.prompt strong{font-size:14px}.prompt span{font-size:12px}.prompt .quiet{padding:5px 8px;font-size:12px}.under{align-items:flex-start;gap:9px}.quiet{padding:7px 10px}.sound span{display:none}.counter{min-width:56px}nav{margin-top:20px}.brand h1{font-size:23px}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.audio-check{display:flex;align-items:center;gap:12px;margin:18px 0 0;color:var(--muted);font-size:14px}.audio-check button{color:var(--gold);flex:none}.audio-check+nav{margin-top:13px}@media(max-width:480px){.audio-check{gap:7px;font-size:12px}.audio-check .quiet{font-size:13px}}
+
+.key .pitch{font-size:clamp(16px,4.2vw,29px);font-weight:700;line-height:1.05}.key .num{font-size:clamp(20px,4vw,32px)}
+
+@media(max-width:480px){.keyboard{min-height:255px;padding:4px;gap:3px}.key{gap:4px}}
+
+.recordbar{margin-top:14px;padding:12px;background:#1e242a;border-radius:12px}.record-actions{display:flex;flex-wrap:wrap;gap:7px;align-items:center}.record{min-height:44px;background:#8b3847;border:1px solid #c06b79;border-radius:11px;padding:8px 13px;color:#fff4ed;font-weight:650;font-size:14px}.record[aria-pressed=true]{background:#b55363}.recordbar p{font-size:13px;color:var(--muted);margin:8px 0 0}.record-actions button:disabled{opacity:.42;cursor:default}@media(max-width:480px){.recordbar{padding:9px}.record-actions{gap:5px}.record-actions button{font-size:12px;padding:8px 10px}}
+
+</style></head>
+<body><main>
+<header><div class="brand"><div class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><div><h1>Пять нот</h1><p>Студия движения · правая рука</p></div></div><button id="sound" class="sound" aria-pressed="true" aria-label="Выключить звук">♪ <span>Звук</span></button></header>
+<div class="audio-check"><button class="quiet" id="testSound">♫ Проверить звук</button><span id="audioStatus" role="status">Нажми для проверки звука.</span></div><nav aria-label="Игры"><button class="tab active" data-tab="piano" aria-pressed="true">Клавиши</button><button class="tab" data-tab="maze" aria-pressed="false">Лабиринт</button><button class="tab" data-tab="draw" aria-pressed="false">Рисование</button></nav>
+<section id="piano" class="panel">
+  <div class="heading"><div><div class="eyebrow">МУЗЫКАЛЬНАЯ СТУДИЯ</div><h2>Поймай свой ритм</h2></div><div class="counter"><strong id="noteCount">0</strong><span>выполнено</span></div></div>
+  <div class="options" aria-label="Режим клавиш"><button class="option active" data-mode="pair">4 и 5</button><button class="option" data-mode="four">Только 4</button><button class="option" data-mode="five">Только 5</button><button class="option" data-mode="all">Все пальцы</button><button class="option" data-mode="free">Свободная игра</button></div>
+  <div class="prompt" aria-live="polite"><div class="signal" id="signal"></div><div><strong id="instruction">Коснись подсвеченной клавиши</strong><span id="detail">Безымянный палец · 4</span></div><button class="quiet" id="skip">Пропустить</button></div>
+  <div class="keyboard" id="keyboard" aria-label="Виртуальные клавиши правой руки"></div>
+  <div class="recordbar" aria-label="Запись мелодии"><div class="record-actions"><button class="record" id="recordMelody" aria-pressed="false">● Запись</button><button class="quiet" id="playMelody" disabled>▶ Прослушать</button><button class="quiet" id="saveMelody" disabled>Скачать WAV</button></div><p id="recordStatus" role="status">Нажми «Запись» и сыграй свою мелодию.</p></div>
+  <div class="under"><span>В задании звук звучит после отпускания.</span><button class="quiet" id="resetPiano">Начать заново</button></div>
+</section>
+<section id="maze" class="panel" hidden>
+  <div class="heading"><div><div class="eyebrow">ЛАБИРИНТ</div><h2>Дорога к звезде</h2></div><div class="counter"><strong id="mazeCount">0</strong><span>из 5 точек</span></div></div>
+  <p class="lead">Веди пальцем от точки к точке по дорожке. Можно также касаться подсвеченных точек по очереди.</p>
+  <div class="options"><button class="option active" data-finger="4">4 · Безымянный</button><button class="option" data-finger="5">5 · Мизинец</button><button class="option" data-finger="any">Любой палец</button></div>
+  <div class="canvas-wrap"><canvas id="mazeCanvas" aria-label="Игровая дорожка с пятью контрольными точками"></canvas></div>
+  <div class="under"><span id="mazeStatus" aria-live="polite">Начни с золотой точки.</span><button class="quiet" id="resetMaze">Новая дорожка</button></div>
+</section>
+<section id="draw" class="panel" hidden>
+  <div class="heading"><div><div class="eyebrow">КАЛЛИГРАФИЯ</div><h2>Линия за линией</h2></div><button class="quiet" id="clearDraw">Очистить</button></div>
+  <p class="lead">Рисуй пальцем по пунктиру или свободно. Линию можно продолжить после паузы.</p>
+  <div class="options"><button class="option active" data-guide="wave">Волна</button><button class="option" data-guide="loop">Петли</button><button class="option" data-guide="spiral">Спираль</button><button class="option" data-guide="free">Свободно</button></div>
+  <div class="canvas-wrap paper"><canvas id="drawCanvas" aria-label="Полотно для рисования пальцем"></canvas></div>
+  <div class="under"><span>Нет оценок за точность.</span><button class="quiet" id="saveDraw">Сохранить рисунок</button></div>
+</section>
+<aside><span class="aside-icon" aria-hidden="true">✦</span><div><strong>В твоём темпе.</strong><p>Это игровой прототип, не медицинский тренажёр. Экран не распознаёт отдельные пальцы и не измеряет разгибание. Согласуй движения с реабилитологом; при боли или утомлении остановись.</p></div></aside>
+<footer>Пять нот · без таймера и штрафов</footer>
+</main><script>
+// Five original piano-like tones, generated locally without external files.
+const noteUrls = [261.63,293.66,329.63,392,440].map(frequency => {
+  const rate=22050,count=Math.floor(rate*0.85);
+  const buffer=new ArrayBuffer(44+count*2),view=new DataView(buffer);
+  const tag=(i,s)=>{for(let k=0;k<s.length;k++)view.setUint8(i+k,s.charCodeAt(k));};
+  tag(0,"RIFF");view.setUint32(4,36+count*2,true);tag(8,"WAVE");
+  tag(12,"fmt ");view.setUint32(16,16,true);view.setUint16(20,1,true);
+  view.setUint16(22,1,true);view.setUint32(24,rate,true);view.setUint32(28,rate*2,true);
+  view.setUint16(32,2,true);view.setUint16(34,16,true);tag(36,"data");view.setUint32(40,count*2,true);
+  const harmonics=[[1,.69,0],[2,.18,2],[3,.08,4],[4,.035,5],[5,.018,7]];
+  for(let k=0;k<count;k++){
+    const t=k/rate,env=Math.min(t/.009,1)*Math.exp(-t*5.2)*Math.min((.85-t)/.032,1);
+    let sample=0;
+    for(const [h,a,d] of harmonics)sample+=a*Math.exp(-t*d)*Math.sin(2*Math.PI*frequency*h*t);
+    view.setInt16(44+k*2,Math.trunc(32767*.72*env*sample),true);
+  }
+  return URL.createObjectURL(new Blob([buffer],{type:"audio/wav"}));
+});
+</script>
+<script>
+"use strict";
+(function(){
+const RATE=22050, MAX_MS=600000, LIMIT=4000;
+function parseWave(buffer){
+  const v=new DataView(buffer);
+  const tag=(i)=>String.fromCharCode(v.getUint8(i),v.getUint8(i+1),v.getUint8(i+2),v.getUint8(i+3));
+  if(tag(0)!=="RIFF"||tag(8)!=="WAVE")throw Error("WAV");
+  let fmt=false, data=null;
+  for(let off=12;off+8<=v.byteLength;){
+    const len=v.getUint32(off+4,true), start=off+8;
+    if(start+len>v.byteLength)throw Error("WAV chunk");
+    if(tag(off)==="fmt "){fmt=len>=16&&v.getUint16(start,true)===1&&v.getUint16(start+2,true)===1&&v.getUint32(start+4,true)===RATE&&v.getUint16(start+14,true)===16;}
+    if(tag(off)==="data"){data=new Int16Array(Math.floor(len/2));for(let i=0;i<data.length;i++)data[i]=v.getInt16(start+i*2,true);}
+    off=start+len+(len%2);
+  }
+  if(!fmt||!data)throw Error("Unsupported WAV");return data;
+}
+function makeWave(events,samples){
+  if(!events.length)throw Error("Empty recording");
+  const starts=events.map(e=>Math.round(e.t*RATE/1000));
+  const size=Math.max(...events.map((e,i)=>starts[i]+samples[e.n-1].length));
+  const mix=new Float32Array(size), next=[Infinity,Infinity,Infinity,Infinity,Infinity];
+  for(let i=events.length-1;i>=0;i--){
+    const n=events[i].n-1,start=starts[i],s=samples[n],len=Math.min(s.length,next[n]-start);
+    for(let k=0;k<len;k++)mix[start+k]+=s[k]*.9;
+    next[n]=start;
+  }
+  let peak=1;for(let i=0;i<size;i++)peak=Math.max(peak,Math.abs(mix[i]));const scale=Math.min(1,32760/peak);
+  const result=new ArrayBuffer(44+size*2),v=new DataView(result);
+  const str=(i,s)=>{for(let k=0;k<s.length;k++)v.setUint8(i+k,s.charCodeAt(k))};
+  str(0,"RIFF");v.setUint32(4,36+size*2,true);str(8,"WAVE");str(12,"fmt ");v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,RATE,true);v.setUint32(28,RATE*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);str(36,"data");v.setUint32(40,size*2,true);
+  for(let i=0;i<size;i++)v.setInt16(44+i*2,Math.round(mix[i]*scale),true);return result;
+}
+if(typeof module!=="undefined"&&module.exports){module.exports={makeWave,parseWave};return;}
+const q=s=>document.querySelector(s), rec=q("#recordMelody"), play=q("#playMelody"), save=q("#saveMelody"), status=q("#recordStatus");
+let recording=false, take=[], saved=[], origin=null, url=null, player=null, samplesPromise=null, generation=0, preparing=false;
+try{const x=JSON.parse(localStorage.getItem("five-notes-melody-v1")||"[]");if(Array.isArray(x)&&x.length<=LIMIT&&x.every((e,i)=>e&&Number.isInteger(e.n)&&e.n>=1&&e.n<=5&&Number.isFinite(e.t)&&e.t>=0&&e.t<=MAX_MS&&(!i||e.t>=x[i-1].t)))saved=x}catch(e){}
+function setStatus(s){status.textContent=s}
+function updateButtons(){rec.textContent=recording?"■ Стоп":saved.length?"● Новая запись":"● Запись";rec.setAttribute("aria-pressed",recording);play.disabled=recording||preparing||!url;save.disabled=recording||preparing||!url;play.textContent=player&&!player.paused?"■ Остановить":"▶ Прослушать"}
+function stopPlayer(){if(player){player.pause();player.currentTime=0;}updateButtons()}
+function loadSamples(){
+  if(!samplesPromise)samplesPromise=Promise.all(Array.from({length:5},(_,i)=>fetch(noteUrls[i]).then(r=>{if(!r.ok)throw Error("Audio load");return r.arrayBuffer()}).then(parseWave))).catch(e=>{samplesPromise=null;throw e});
+  return samplesPromise;
+}
+async function prepare(){
+  const my=++generation;stopPlayer();if(url){URL.revokeObjectURL(url);url=null;}player=null;
+  if(!saved.length){preparing=false;setStatus("Нажми «Запись» и сыграй свою мелодию.");updateButtons();return;}
+  preparing=true;setStatus("Готовлю запись · "+saved.length+" нот…");updateButtons();
+  try{
+    const samples=await loadSamples();if(my!==generation)return;
+    const blob=new Blob([makeWave(saved,samples)],{type:"audio/wav"});url=URL.createObjectURL(blob);
+    player=new Audio(url);player.onended=()=>{updateButtons();setStatus("Запись готова · "+saved.length+" нот")};
+    player.onpause=updateButtons;player.onplay=updateButtons;
+    setStatus("Запись готова · "+saved.length+" нот");
+  }catch(e){if(my!==generation)return;setStatus("Не удалось подготовить звук. Попробуй сделать новую запись.")}
+  finally{if(my===generation){preparing=false;updateButtons()}}
+}
+function finish(){
+  recording=false;
+  if(take.length){saved=take.slice();try{localStorage.setItem("five-notes-melody-v1",JSON.stringify(saved))}catch(e){}prepare();}
+  else if(saved.length&&!url)prepare();else{setStatus(saved.length?"Предыдущая запись сохранена.":"Ни одной ноты не записано.");updateButtons();}
+}
+rec.onclick=()=>{
+  if(recording){finish();return;}
+  stopPlayer();++generation;preparing=false;recording=true;take=[];origin=null;
+  setStatus("Запись идёт · играй в своём темпе");updateButtons();loadSamples().catch(()=>{});
+};
+window.recordKey=n=>{
+  if(player&&!player.paused)stopPlayer();
+  if(!recording)return;
+  const now=performance.now();if(origin===null)origin=now;
+  const t=Math.round(now-origin);
+  if(t>MAX_MS||take.length>=LIMIT){finish();return;}
+  take.push({n,t});setStatus("Записывается · "+take.length+" нот");
+};
+play.onclick=()=>{
+  if(!player)return;
+  if(!player.paused){stopPlayer();setStatus("Запись готова · "+saved.length+" нот");return;}
+  player.currentTime=0;player.play().then(()=>{updateButtons();setStatus("Звучит твоя мелодия")}).catch(()=>setStatus("Браузер заблокировал звук. Нажми «Прослушать» ещё раз."));
+};
+save.onclick=()=>{if(!url)return;const a=document.createElement("a");a.href=url;a.download="my-five-notes.wav";document.body.appendChild(a);a.click();a.remove();};
+if(saved.length)prepare();else updateButtons();
+})();
+
+</script>
+<script>
+"use strict";
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+let sound=true;
+const tones=Array.from({length:5},(_,i)=>{const a=new Audio(noteUrls[i]);a.preload='auto';a.volume=.9;return a});
+function note(n){
+  if(!sound)return;
+  const tone=tones[n-1];
+  if(!tone)return;
+  try {
+    tone.currentTime=0;
+    const result=tone.play();
+    if(result)result.then(()=>{$("#audioStatus").textContent="Звук включён · слушай ноту"}).catch(()=>{$("#audioStatus").textContent="Звук заблокирован браузером. Нажми «Проверить звук» и проверь громкость мультимедиа."});
+  }catch(e){$("#audioStatus").textContent="Не удалось воспроизвести звук. Нажми «Проверить звук».";}
+}
+$("#sound").onclick=()=>{sound=!sound;$("#sound").setAttribute("aria-pressed",sound);$("#sound").setAttribute("aria-label",sound?"Выключить звук":"Включить звук");$("#sound").innerHTML=sound?'♪ <span>Звук</span>':'♪ <span>Без звука</span>';if(sound)note(1);else{tones.forEach(t=>t.pause());$("#audioStatus").textContent="Звук выключен."}};
+$("#testSound").onclick=()=>{if(!sound){$("#sound").click();return;}note(3)};
+let mode="pair",idx=0,count=0,held=null;
+const sequences={pair:[4,5],four:[4],five:[5],all:[1,2,3,4,5,4,3,2],free:[]};
+const names=["Большой","Указательный","Средний","Безымянный","Мизинец"], short=["Большой","Указат.","Средний","Безым.","Мизинец"],pitchNames=["До","Ре","Ми","Соль","Ля"];
+const keyboard=$("#keyboard");
+for(let i=1;i<=5;i++){const b=document.createElement("button");b.className="key";b.dataset.n=i;b.setAttribute("aria-label",i+" — "+names[i-1]+", нота "+pitchNames[i-1]);b.innerHTML='<span class="pitch">'+pitchNames[i-1]+'</span><span class="num">'+i+'</span><small>'+short[i-1]+'</small>';keyboard.append(b);
+  b.addEventListener("pointerdown",e=>{if(held!==null)return;e.preventDefault();b.setPointerCapture(e.pointerId);press(i)});
+  b.addEventListener("pointerup",e=>{if(held===i)release(i,true)});
+  b.addEventListener("pointercancel",()=>{if(held===i)release(i,false)});
+  b.addEventListener("lostpointercapture",()=>{if(held===i)release(i,false)});
+  b.addEventListener("keydown",e=>{if((e.key===" "||e.key==="Enter")&&!e.repeat){e.preventDefault();if(held===null)press(i)}});
+  b.addEventListener("keyup",e=>{if(e.key===" "||e.key==="Enter"){e.preventDefault();if(held===i)release(i,true)}});
+  b.addEventListener("click",e=>{if(e.detail===0&&held===null&&e.pointerType!=="mouse"){/* keyboard keyup handles ordinary clicks; accessibility click fallback */ if(!e.isTrusted)return; if(Date.now()-lastRelease>200){press(i);release(i,true)}}});
+}
+let lastRelease=0;
+function target(){return sequences[mode][idx%Math.max(1,sequences[mode].length)]}
+function paintKeys(){const t=target();$$(".key").forEach(k=>{const n=+k.dataset.n;k.classList.toggle("target",n===t);k.classList.toggle("muted",mode!=="all"&&mode!=="free"&&!sequences[mode].includes(n));k.classList.toggle("held",n===held);});
+$("#instruction").textContent=held!==null?"Теперь отпусти клавишу":mode==="free"?"Играй так, как хочется":"Коснись подсвеченной клавиши";
+$("#detail").textContent=held!==null?names[held-1]+" · "+held+" · "+pitchNames[held-1]:mode==="free"?"Любые клавиши":names[t-1]+" · "+t+" · "+pitchNames[t-1];
+$("#skip").hidden=mode==="free";$("#noteCount").textContent=count;}
+function press(n){held=n;paintKeys()}
+function release(n,complete){held=null;lastRelease=Date.now();if(complete){note(n);window.recordKey?.(n);if(mode==="free"||n===target()){count++;idx++;}}paintKeys()}
+function resetPiano(){held=null;idx=0;count=0;paintKeys()}
+$$("[data-mode]").forEach(b=>b.onclick=()=>{mode=b.dataset.mode;$$("[data-mode]").forEach(c=>c.classList.toggle("active",c===b));resetPiano()});
+$("#skip").onclick=()=>{held=null;idx++;paintKeys()};$("#resetPiano").onclick=resetPiano;paintKeys();
+const maze=$("#mazeCanvas"), mc=maze.getContext("2d");let mindex=0,variant=0,mazeDragging=false;
+const routes=[[[.13,.73],[.30,.73],[.30,.28],[.62,.28],[.62,.70],[.87,.70]],[[.14,.28],[.38,.28],[.38,.72],[.64,.72],[.64,.30],[.87,.30]],[[.12,.55],[.29,.55],[.42,.25],[.64,.25],[.72,.72],[.88,.55]]];
+function size(c){const r=c.getBoundingClientRect();return [r.width,r.height]}
+function fit(c){let [w,h]=size(c);if(!w||!h)return false;let d=Math.min(devicePixelRatio||1,2);c.width=Math.round(w*d);c.height=Math.round(h*d);c.getContext("2d").setTransform(d,0,0,d,0,0);return true;}
+function mazePaint(){let [w,h]=size(maze);if(!w||!h)return;mc.clearRect(0,0,w,h);let p=routes[variant].map(([x,y])=>[x*w,y*h]);mc.strokeStyle="#33494a";mc.lineWidth=Math.min(48,w*.15);mc.lineCap="round";mc.lineJoin="round";mc.beginPath();p.forEach(([x,y],i)=>i?mc.lineTo(x,y):mc.moveTo(x,y));mc.stroke();mc.strokeStyle="#80bba4";mc.lineWidth=7;mc.beginPath();p.slice(0,mindex+1).forEach(([x,y],i)=>i?mc.lineTo(x,y):mc.moveTo(x,y));mc.stroke();p.forEach(([x,y],i)=>{mc.beginPath();mc.arc(x,y,i===mindex?18:13,0,Math.PI*2);mc.fillStyle=i<mindex?"#9eddc7":i===mindex?"#e7bc6c":"#506966";mc.fill();if(i===p.length-1){mc.font="19px system-ui";mc.textAlign="center";mc.textBaseline="middle";mc.fillStyle="#18272a";mc.fillText("★",x,y+1)}});
+$("#mazeCount").textContent=Math.max(0,Math.min(5,mindex-1));$("#mazeStatus").textContent=mindex>=p.length?"Звезда найдена!":mindex===0?"Начни с золотой точки.":"Следуй к золотой точке.";}
+function mazeTouch(e){if(mindex>=6)return;let r=maze.getBoundingClientRect(),[x,y]=routes[variant][mindex],dx=e.clientX-r.left-x*r.width,dy=e.clientY-r.top-y*r.height;if(Math.hypot(dx,dy)<Math.max(25,Math.min(38,r.width*.105))){mindex++;note(mindex%5+1);mazePaint()}}
+maze.addEventListener("pointerdown",e=>{mazeDragging=true;maze.setPointerCapture(e.pointerId);mazeTouch(e)});maze.addEventListener("pointermove",e=>{if(mazeDragging)mazeTouch(e)});for(let ev of ["pointerup","pointercancel","lostpointercapture"])maze.addEventListener(ev,()=>mazeDragging=false);
+$("#resetMaze").onclick=()=>{mindex=0;variant=(variant+1)%routes.length;mazePaint()};$$("[data-finger]").forEach(b=>b.onclick=()=>{$$("[data-finger]").forEach(c=>c.classList.toggle("active",c===b));mindex=0;mazePaint()});
+const draw=$("#drawCanvas"),dc=draw.getContext("2d");let guide="wave",strokes=[],current=null;
+function drawPaint(){let [w,h]=size(draw);if(!w||!h)return;dc.clearRect(0,0,w,h);dc.fillStyle="#e8dfc9";dc.fillRect(0,0,w,h);dc.strokeStyle="#b7a785";dc.lineWidth=2;dc.setLineDash([6,8]);dc.beginPath();if(guide==="wave"){for(let j=0;j<=150;j++){let t=j/150,x=(.08+.84*t)*w,y=(.5+.24*Math.sin(t*4*Math.PI))*h;j?dc.lineTo(x,y):dc.moveTo(x,y)}}else if(guide==="loop"){for(let j=0;j<=200;j++){let t=j/200,x=(.12+.76*t-.05*Math.sin(t*6*Math.PI))*w,y=(.52+.25*Math.cos(t*6*Math.PI))*h;j?dc.lineTo(x,y):dc.moveTo(x,y)}}else if(guide==="spiral"){for(let j=0;j<=260;j++){let t=j/260,a=t*4.5*Math.PI,r=.39*(1-t),x=w*.5+Math.cos(a)*r*Math.min(w,h),y=h*.5+Math.sin(a)*r*Math.min(w,h);j?dc.lineTo(x,y):dc.moveTo(x,y)}}dc.stroke();dc.setLineDash([]);dc.strokeStyle="#7b3147";dc.fillStyle="#7b3147";dc.lineWidth=5;dc.lineJoin="round";dc.lineCap="round";for(let s of strokes){if(!s.length)continue;if(s.length===1){dc.beginPath();dc.arc(s[0][0]*w,s[0][1]*h,2.5,0,Math.PI*2);dc.fill();continue}dc.beginPath();s.forEach(([x,y],i)=>i?dc.lineTo(x*w,y*h):dc.moveTo(x*w,y*h));dc.stroke()}}
+function drawPoint(e){let r=draw.getBoundingClientRect();return [Math.max(0,Math.min(1,(e.clientX-r.left)/r.width)),Math.max(0,Math.min(1,(e.clientY-r.top)/r.height))]}
+draw.addEventListener("pointerdown",e=>{if(current)return;draw.setPointerCapture(e.pointerId);current=[drawPoint(e)];strokes.push(current);drawPaint()});draw.addEventListener("pointermove",e=>{if(current){current.push(drawPoint(e));drawPaint()}});for(let ev of ["pointerup","pointercancel","lostpointercapture"])draw.addEventListener(ev,()=>current=null);
+$$("[data-guide]").forEach(b=>b.onclick=()=>{guide=b.dataset.guide;strokes=[];$$("[data-guide]").forEach(c=>c.classList.toggle("active",c===b));drawPaint()});$("#clearDraw").onclick=()=>{strokes=[];drawPaint()};$("#saveDraw").onclick=()=>{const a=document.createElement("a");a.download="five-notes-drawing.png";a.href=draw.toDataURL("image/png");a.click()};
+function resize(){if(fit(maze))mazePaint();if(fit(draw))drawPaint()}
+$$(".tab").forEach(b=>b.onclick=()=>{held=null;paintKeys();$$(".tab").forEach(c=>{c.classList.toggle("active",c===b);c.setAttribute("aria-pressed",c===b)});$$(".panel").forEach(p=>p.hidden=p.id!==b.dataset.tab);requestAnimationFrame(resize)});window.addEventListener("resize",resize);window.addEventListener("blur",()=>{held=null;current=null;mazeDragging=false;paintKeys()});resize();
+
+</script></body></html>
+
+
+
+
